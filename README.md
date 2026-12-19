@@ -1,2 +1,4 @@
-# first_repo_ass_01
-Python Fundamentals Internship Assignment 1 – Solutions for username validation, student marks analysis, and online shopping discount eligibility using Python.
+A practical journey into Python programming through real-world problem-solving exercises.
+Exploring user input, validation, data handling, logical conditions, and calculations.
+Implementing core Python concepts through three hands-on tasks.
+Part of my AIML Internship – Assignment 01.
